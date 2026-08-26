@@ -1,0 +1,25 @@
+p{
+    font-family: 'Arial', sans-serif;
+    color: #333333;
+}
+#judul-utama {
+    color: maroon;
+    text-align: center;
+    background-color: lightgray;
+    font-size: 36px;
+}
+.highlight {
+    background-color: lightgray;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: 'Arial', sans-serif;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+th{
+    border: 1px solid black;
+    padding: 8px;
+    background-color: lightgray;
+}
